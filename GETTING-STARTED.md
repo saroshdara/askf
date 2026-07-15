@@ -49,7 +49,7 @@ one at a time.
 
 ## Step 5: What to expect
 
-Claude will inspect your database, check any existing documentation you pointed it to, and build an inventory of what actually exists. It'll infer meaning where naming makes it genuinely obvious, and batch anything ambiguous into grouped questions rather than guessing. Answer those as they come. Every claim gets tagged Confirmed, Inferred, or Verified, so you always know how much to trust a given entry.
+Claude will inspect your database, check any existing documentation you pointed it to, and build an inventory of what actually exists. It'll infer meaning where naming makes it genuinely obvious, and batch anything ambiguous into grouped questions rather than guessing. Answer those as they come. Every claim gets tagged Confirmed, Inferred, Verified, or Flagged, so you always know how much to trust a given entry, including the case where a direct question didn't quite get a direct answer.
 
 For anything beyond a small database, expect this to take a few passes, schema by schema, rather than one sitting.
 

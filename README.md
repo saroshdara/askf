@@ -8,7 +8,7 @@ Connecting an AI system to a database does not produce accurate answers by defau
 
 ## What ASKF does
 
-ASKF defines a small set of content areas (Inventory, Meaning, Logic, Trust & Boundaries, Worked Examples, AI Operating Instructions), a workflow for populating them by inspecting a live database and reconciling it against any existing documentation, and a tagging system (Confirmed, Inferred, Verified) that tracks how sure anyone actually is about each claim.
+ASKF defines a small set of content areas (Inventory, Meaning, Logic, Trust & Boundaries, Worked Examples, AI Operating Instructions), a workflow for populating them by inspecting a live database and reconciling it against any existing documentation, and a tagging system (Confirmed, Inferred, Verified, Flagged) that tracks how sure anyone actually is about each claim, including the case where a direct question didn't get a direct answer.
 
 Applying ASKF to a specific database produces an ASKL (AI Semantic Knowledge Layer): a small set of markdown files an AI can load directly into context and use to answer questions accurately.
 
